@@ -116,7 +116,7 @@ h1{font-size:clamp(1.65rem,3.7vw,3rem);line-height:1.2;font-weight:700}h2{font-s
 .winter #snow{display:block;position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:8}
 .winter .ticket{border-top:7px solid #fff}
 @media(max-width:900px){.winter .drift{bottom:30px}}
-@media(prefers-reduced-motion:reduce){.winter #snow,.greet button{display:none}.winter .garland{animation:none}}
+@media(prefers-reduced-motion:reduce){.winter #snow,#snowbtn{display:none}.winter .garland{animation:none}}
 @media print{.winter .garland,.winter .greet,.winter #snow,.winter .drift{display:none}}
 
 .cap{display:none}
@@ -127,12 +127,14 @@ h1{font-size:clamp(1.65rem,3.7vw,3rem);line-height:1.2;font-weight:700}h2{font-s
 .winter .ticket{border-top:0}
 .winter .chips{row-gap:14px}
 .flake{position:fixed;z-index:12;border-radius:50%;background:#fff;box-shadow:0 0 3px #2b4a7a99;pointer-events:none}
+
+.greet #music{opacity:1;text-decoration:none}.greet #music[aria-pressed=true]{background:#ffe27a;color:#6d0f1d;border-color:#ffe27a}
 </style></head><body>
 <a class="skip" href="#main">Перейти до змісту</a>
 <header><div class="wrap bar"><a class="logo" href="#main"><i></i><span>Супровід ветеранів<small>Лозівський міський центр соціальних служб</small></span></a>
 <nav id="nav" aria-label="Головне меню"><a href="#help">Допомога</a><a href="#team">Фахівці</a><a href="#app">Поруч</a><a href="#faq">Питання</a><a href="#lines">Гарячі лінії</a><a href="#community">Facebook</a><a href="#contacts">Контакти</a></nav>
 <div class="tools"><button type="button" class="tool" id="size" aria-pressed="false" aria-label="Більший шрифт">А+</button><button type="button" class="tool" id="menu" aria-label="Меню" aria-expanded="false" aria-controls="nav">☰</button></div></div><div id="progress"></div><div class="garland" aria-hidden="true"></div></header>
-<main id="main"><div class="greet"><div class="wrap"><strong>З Новим 2027 роком та Різдвом Христовим!</strong><span>Миру, тепла й щасливого повернення додому кожній родині.</span><button type="button" id="snowbtn" aria-pressed="true">❄ Сніг</button></div></div>
+<main id="main"><div class="greet"><div class="wrap"><strong>З Новим 2027 роком та Різдвом Христовим!</strong><span>Миру, тепла й щасливого повернення додому кожній родині.</span><button type="button" id="snowbtn" aria-pressed="true">❄ Сніг</button> <button type="button" id="music" aria-pressed="false">🎵 Увімкнути «Щедрик»</button></div></div>
 <div class="hero"><svg class="drift l" viewBox="0 0 300 180" aria-hidden="true"><path d="M55 8L87 60Q55 51 23 60Z" fill="#12473a"/><path d="M55 8L67 27Q55 22 43 27Z" fill="#fff"/><path d="M55 32L99 84Q55 76 11 84Z" fill="#12473a"/><path d="M55 32L72 52Q55 46 38 52Z" fill="#fff"/><path d="M55 59L110 111Q55 103 -0 111Z" fill="#12473a"/><path d="M55 59L76 79Q55 73 34 79Z" fill="#fff"/><path d="M115 65L136 99Q115 94 94 99Z" fill="#12473a"/><path d="M115 65L123 78Q115 74 107 78Z" fill="#fff"/><path d="M115 81L144 115Q115 110 86 115Z" fill="#12473a"/><path d="M115 81L126 94Q115 90 104 94Z" fill="#fff"/><path d="M115 98L151 133Q115 127 79 133Z" fill="#12473a"/><path d="M115 98L129 111Q115 108 101 111Z" fill="#fff"/><path d="M22 93L38 119Q22 115 6 119Z" fill="#12473a"/><path d="M22 93L28 103Q22 100 16 103Z" fill="#fff"/><path d="M22 105L44 132Q22 128 -0 132Z" fill="#12473a"/><path d="M22 105L30 116Q22 113 14 116Z" fill="#fff"/><path d="M22 119L50 145Q22 141 -6 145Z" fill="#12473a"/><path d="M22 119L33 129Q22 126 11 129Z" fill="#fff"/><path d="M0 180V140C60 128 120 168 300 180Z" fill="#eef5ff"/></svg><svg class="drift r" viewBox="0 0 300 180" aria-hidden="true"><path d="M245 8L277 60Q245 51 213 60Z" fill="#12473a"/><path d="M245 8L257 27Q245 22 233 27Z" fill="#fff"/><path d="M245 32L289 84Q245 76 201 84Z" fill="#12473a"/><path d="M245 32L262 52Q245 46 228 52Z" fill="#fff"/><path d="M245 59L300 111Q245 103 190 111Z" fill="#12473a"/><path d="M245 59L266 79Q245 73 224 79Z" fill="#fff"/><path d="M185 65L206 99Q185 94 164 99Z" fill="#12473a"/><path d="M185 65L193 78Q185 74 177 78Z" fill="#fff"/><path d="M185 81L214 115Q185 110 156 115Z" fill="#12473a"/><path d="M185 81L196 94Q185 90 174 94Z" fill="#fff"/><path d="M185 98L221 133Q185 127 149 133Z" fill="#12473a"/><path d="M185 98L199 111Q185 108 171 111Z" fill="#fff"/><path d="M278 93L294 119Q278 115 262 119Z" fill="#12473a"/><path d="M278 93L284 103Q278 100 272 103Z" fill="#fff"/><path d="M278 105L300 132Q278 128 256 132Z" fill="#12473a"/><path d="M278 105L286 116Q278 113 270 116Z" fill="#fff"/><path d="M278 119L306 145Q278 141 250 145Z" fill="#12473a"/><path d="M278 119L289 129Q278 126 267 129Z" fill="#fff"/><path d="M300 180V140C240 128 180 168 0 180Z" fill="#eef5ff"/></svg><div class="wrap hgrid"><div><p class="status" id="status">Пн–пт, 08:00–17:00</p><h1>Повернення — це маршрут.<mark>Пройдемо його разом.</mark></h1><p class="lead">Безоплатний супровід ветеранів і ветеранок, демобілізованих осіб та їхніх родин у Лозівській міській територіальній громаді.</p></div>
 <div><svg class="map" viewBox="0 0 460 390" role="group" aria-label="Схема населених пунктів"><path class="track" d="M220 200V85"/><path class="run" d="M220 200V85"/><path class="track" d="M40 60L220 200L420 90"/><path class="track" d="M40 340L220 200L420 320"/><path class="run" d="M40 60L220 200L420 90"/><path class="run" d="M40 340L220 200L420 320"/><g class="st" data-f="orilka" role="button" tabindex="0" aria-pressed="false" aria-label="Орілька: показати фахівців"><circle class="hit" cx="40" cy="60" r="34"/><circle class="dot" cx="40" cy="60" r="13"/><text x="62" y="48" text-anchor="start">Орілька</text></g><g class="st" data-f="krasn" role="button" tabindex="0" aria-pressed="false" aria-label="Краснопавлівка: показати фахівців"><circle class="hit" cx="420" cy="90" r="34"/><circle class="dot" cx="420" cy="90" r="13"/><text x="438" y="62" text-anchor="end">Краснопавлівка</text></g><g class="st" data-f="lyman" role="button" tabindex="0" aria-pressed="false" aria-label="Лиманівка: показати фахівців"><circle class="hit" cx="40" cy="340" r="34"/><circle class="dot" cx="40" cy="340" r="13"/><text x="30" y="378" text-anchor="start">Лиманівка</text></g><g class="st" data-f="lozova" role="button" tabindex="0" aria-pressed="false" aria-label="Лозова: показати фахівців"><circle class="hit" cx="220" cy="200" r="34"/><circle class="dot" cx="220" cy="200" r="22"/><text x="220" y="252" text-anchor="middle">Лозова</text></g><g class="tmo" role="button" tabindex="0" aria-label="ТМО, територіальне медичне об’єднання: показати фахівців"><circle class="hit" cx="220" cy="85" r="34"/><rect class="dot" x="200" y="65" width="40" height="40" rx="11"/><path class="cross" d="M220 74V96M209 85H231"/><text x="220" y="48" text-anchor="middle">ТМО</text></g><circle cx="420" cy="320" r="10" class="home"/><text class="homet" x="440" y="358" text-anchor="end">Ви вдома</text></svg><p class="hint">Це схема, не карта. Натисніть на свій населений пункт, щоб побачити фахівців</p></div></div></div>
 <div class="wrap"><div class="ticket" id="ticket"><a href="tel:+380956841312"><span>Фахівці в громаді</span><strong>095 684 13 12</strong></a><a href="tel:+380637735203"><span>Фахівці в медичних закладах</span><strong>063 773 52 03</strong></a></div></div>
@@ -204,5 +206,23 @@ el.addEventListener('pointerenter',()=>shake(el));el.addEventListener('pointerdo
 addEventListener('touchmove',e=>{const t=e.touches[0],h=document.elementFromPoint(t.clientX,t.clientY),el=h&&h.closest('.snowy');if(el)shake(el)},{passive:true});
 const btn=document.getElementById('snowbtn'),sync=()=>root.classList.toggle('nosnow',btn.getAttribute('aria-pressed')==='false');
 btn.addEventListener('click',sync);sync();
+})();
+
+(()=>{const btn=document.getElementById('music'),AC=window.AudioContext||window.webkitAudioContext;if(!AC){btn.hidden=true;return}
+let ctx,out,timer,next=0,bar=0;
+const B=0.36,hz=m=>440*Math.pow(2,(m-69)/12),motif=[[70,0,1],[69,1,.5],[70,1.5,.5],[67,2,1]];
+const note=(m,t,d,v)=>{[[1,1],[2,.22],[3,.07]].forEach(([k,a])=>{const o=ctx.createOscillator(),g=ctx.createGain();o.frequency.value=hz(m)*k;
+g.gain.setValueAtTime(0.0001,t);g.gain.exponentialRampToValueAtTime(v*a,t+.015);g.gain.exponentialRampToValueAtTime(0.0001,t+d*B+.25);o.connect(g).connect(out);o.start(t);o.stop(t+d*B+.3)})};
+const play=()=>{while(next<ctx.currentTime+.4){const i=bar%24;motif.forEach(([m,at,d])=>note(m,next+at*B,d,.22));
+const low=[62,63,65,63][i%4];
+if(i>=4&&i<16)note(low,next,3,.1);
+if(i>=8&&i<20)note([55,53,51,50][i%4],next,3,.09);
+if(i>=16&&i<20)motif.forEach(([m,at,d])=>note(m+12,next+at*B,d,.07));
+next+=3*B;bar++}};
+const stop=()=>{clearInterval(timer);if(ctx){ctx.close();ctx=null}btn.setAttribute('aria-pressed','false');btn.textContent='🎵 Увімкнути «Щедрик»'};
+const start=()=>{ctx=new AC();out=ctx.createGain();out.gain.setValueAtTime(0.0001,ctx.currentTime);out.gain.exponentialRampToValueAtTime(.55,ctx.currentTime+2);out.connect(ctx.destination);
+ctx.resume();next=ctx.currentTime+.1;bar=0;play();timer=setInterval(play,100);btn.setAttribute('aria-pressed','true');btn.textContent='🔇 Вимкнути музику'};
+btn.onclick=()=>ctx?stop():start();
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&ctx)stop()});
 })();
 </script></body></html>
